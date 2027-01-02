@@ -1,5 +1,5 @@
 window.examData = {
-  "title": "Exam 8 – IPF Technical Rules 2026",
+  "title": "Exam 8 – IPF Technical Rules 2027",
   "sections": [
     {
       "title": "1. General Rules of Powerlifting",
@@ -290,19 +290,19 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e8_s3_q6",
-          "text": "Four approved knee sleeves are presented in the right size. Which feature can be accepted if there is no appreciable support or rebound?",
+          "id": "ipf27_e8_s3_q6",
+          "text": "An inspector checks four otherwise compliant knee sleeves. Which feature is acceptable under the shape and construction rules?",
           "options": {
-            "A": "A ventilation hole in the outer covering only",
-            "B": "A drawstring at the upper edge only",
-            "C": "A stitched seam in an otherwise continuous sleeve",
-            "D": "A thin pad behind the knee only"
+            "A": "A ventilation hole through the fabric covering only",
+            "B": "A concealed drawstring at the upper edge",
+            "C": "A cylindrical upper section and a conical lower section",
+            "D": "A thin pad stitched behind the knee"
           },
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e8_s3_q7",
-          "text": "Which supportive wrap satisfies both the material and supplier provisions?",
+          "id": "ipf27_e8_s3_q7",
+          "text": "Which supportive woven elastic wrap satisfies both the construction and manufacturer requirements?",
           "options": {
             "A": "Single-ply woven elastic, cotton covering, approved commercial maker",
             "B": "Single-ply polyester-covered elastic from an unregistered maker",

@@ -1,5 +1,5 @@
 window.examData = {
-  "title": "Exam 10 – IPF Technical Rules 2026",
+  "title": "Exam 10 – IPF Technical Rules 2027",
   "sections": [
     {
       "title": "1. General Rules of Powerlifting",
@@ -93,15 +93,15 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e10_s1_q9",
-          "text": "Of four best totals in the correct class, which qualifies for the roster under the standard event and timing conditions?",
+          "id": "ipf27_e10_s1_q9",
+          "text": "A team manager is checking a lifter’s totals for the preliminary roster. All four results were in the nominated class. Which one meets both the competition-level and time requirements?",
           "options": {
-            "A": "International championship eight months ago",
+            "A": "International championship 19 months ago",
             "B": "Club competition two months ago",
             "C": "Regional training trial last month",
-            "D": "National championship thirteen months ago"
+            "D": "National championship 17 months ago"
           },
-          "answer": "A"
+          "answer": "D"
         },
         {
           "id": "ipf26v3_e10_s1_q10",
@@ -197,13 +197,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e10_s2_q8",
-          "text": "What distinction applies to a 0.25 kg disc appearing in the equipment table and the margin for a new record?",
+          "id": "ipf27_e10_s2_q8",
+          "text": "What is the lightest pair of discs expressly listed for record loading, and what is the minimum improvement on the existing World record?",
           "options": {
-            "A": "A lighter disc may be used, but the record must improve by at least 0.5 kg",
-            "B": "Its appearance makes 0.25 kg a valid record improvement",
-            "C": "A record load may contain only standard discs of 1.25 kg or more",
-            "D": "Its appearance permits 0.25 kg increases for ordinary attempts"
+            "A": "Two 0.25 kg discs, minimum improvement 0.5 kg",
+            "B": "Two 0.25 kg discs, minimum improvement 0.25 kg",
+            "C": "Two 0.5 kg discs, minimum improvement 0.5 kg",
+            "D": "Two 0.5 kg discs, minimum improvement 1 kg"
           },
           "answer": "A"
         },
@@ -257,15 +257,15 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e10_s3_q3",
-          "text": "A standard short singlet is measured down the inside leg from the top of the crotch while worn standing. Which is the longest permitted measurement?",
+          "id": "ipf27_e10_s3_q3",
+          "text": "An approved standard short non-supportive singlet has been altered. Worn standing, it now measures 25.5 cm from the top of the crotch down the inside leg. What should the equipment referees decide?",
           "options": {
-            "A": "15 cm",
-            "B": "30 cm",
-            "C": "24 cm",
-            "D": "25 cm"
+            "A": "Reject it because the limit is 25 cm",
+            "B": "Accept it because the original model is approved",
+            "C": "Reject it because the limit is 15 cm",
+            "D": "Accept it because there is a 1 cm tolerance"
           },
-          "answer": "D"
+          "answer": "A"
         },
         {
           "id": "ipf26v3_e10_s3_q4",
@@ -558,8 +558,8 @@ window.examData = {
       "title": "6. Order of Competition",
       "questions": [
         {
-          "id": "ipf26v3_e10_s6_q1",
-          "text": "In the appointments list on page 30, what qualifications are stated for the timekeeper and Technical Controller respectively, before considering the separate appointment provision in 8.2?",
+          "id": "ipf27_e10_s6_q1",
+          "text": "Using only the appointment list immediately before Rule 6.2, what qualifications are given for the timekeeper and Technical Controller respectively?",
           "options": {
             "A": "International referee and national referee only",
             "B": "Qualified referee and qualified international referee",

@@ -1,5 +1,5 @@
 window.examData = {
-  "title": "Exam 6 – IPF Technical Rules 2026",
+  "title": "Exam 6 – IPF Technical Rules 2027",
   "sections": [
     {
       "title": "1. General Rules of Powerlifting",
@@ -16,13 +16,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e6_s1_q2",
-          "text": "Six eligible lifters earn 12, 9, 7, 5, 3 and 2 points. With no referee penalty, how many points count?",
+          "id": "ipf26v3_e6_s1_q2_r2",
+          "text": "Six members of one nation make a total. With no referee penalty in force, which results count towards the team score?",
           "options": {
-            "A": "33",
-            "B": "38",
-            "C": "31",
-            "D": "36"
+            "A": "The four best placings",
+            "B": "All six placings",
+            "C": "Only podium placings",
+            "D": "The five best placings"
           },
           "answer": "D"
         },
@@ -49,13 +49,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e6_s1_q5",
-          "text": "A lifter born in November 2008 enters a meet in December 2026. Which is the earliest possible Open entry date?",
+          "id": "ipf26v3_e6_s1_q5_r2",
+          "text": "Which date marks the start of Open eligibility for a Junior lifter?",
           "options": {
-            "A": "November 2027 on their birthday",
-            "B": "1 January 2026",
-            "C": "1 January 2028",
-            "D": "1 January 2027"
+            "A": "1 January of the year they turn 18",
+            "B": "Their 19th birthday",
+            "C": "The day after their 18th birthday",
+            "D": "1 January of the year they turn 19"
           },
           "answer": "D"
         },
@@ -120,8 +120,8 @@ window.examData = {
       "title": "2. Equipment and Specifications",
       "questions": [
         {
-          "id": "ipf26v3_e6_s2_q1",
-          "text": "A bench has a 109 cm inside gap between rests and the bar rest adjusts from 75 to 110 cm. What fails?",
+          "id": "ipf26v3_e6_s2_q1_r2",
+          "text": "The inside gap between the bar rests is 1.09 m and the adjustable rests cover 75–110 cm from the floor. Which check fails?",
           "options": {
             "A": "Inside gap only",
             "B": "Neither",
@@ -153,35 +153,35 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e6_s2_q4",
-          "text": "An organiser offers a 3.8 m by 2.4 m platform with a compliant surface and height. What is the smallest dimension change required?",
+          "id": "ipf26v3_e6_s2_q4_r2",
+          "text": "A proposed platform is 3.8 m long and 2.4 m wide. The surface and height comply. Which specification prevents approval?",
           "options": {
-            "A": "No change because the total area exceeds 6.25 m²",
-            "B": "Shorten the long side by 30 cm",
-            "C": "Widen the short side by 60 cm",
-            "D": "Widen the short side by 10 cm"
+            "A": "The length exceeds the maximum",
+            "B": "Both dimensions are outside the permitted range",
+            "C": "The platform complies because the longer side is within range",
+            "D": "The width is below the minimum"
           },
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e6_s2_q5",
-          "text": "Which pair gives the maximum overall bar length and the minimum distance between collar faces?",
+          "id": "ipf26v3_e6_s2_q5_r2",
+          "text": "Which pair gives the maximum overall bar length and minimum distance between collar faces?",
           "options": {
-            "A": "2,210 mm and 1,310 mm",
-            "B": "2,100 mm and 1,320 mm",
-            "C": "2,200 mm and 1,320 mm",
-            "D": "2,200 mm and 1,310 mm"
+            "A": "2.21 m and 1.31 m",
+            "B": "2.10 m and 1.32 m",
+            "C": "2.20 m and 1.32 m",
+            "D": "2.20 m and 1.31 m"
           },
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e6_s2_q6",
-          "text": "What limits are printed for a 0.25 kg record disc?",
+          "id": "ipf26v3_e6_s2_q6_r2",
+          "text": "A calibration report expresses a disc discrepancy as a percentage. What is the reference value for the rulebook percentage?",
           "options": {
-            "A": "247.5–252.5 g",
-            "B": "240–260 g",
-            "C": "245–255 g",
-            "D": "249–251 g"
+            "A": "The weight of the complete loaded barbell",
+            "B": "The total marked weight on the sleeve",
+            "C": "The face value of that individual disc",
+            "D": "The measured mass of both matching discs together"
           },
           "answer": "C"
         },
@@ -246,24 +246,24 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e6_s3_q2",
-          "text": "The near and far edges of a tongue loop are 22 cm and 26 cm from the belt end. What is the problem?",
+          "id": "ipf26v3_e6_s3_q2_r2",
+          "text": "A referee is checking the position of a belt’s tongue loop. Which distance and reference point does the rule specify?",
           "options": {
-            "A": "Both measurements meet the limits",
-            "B": "The far edge exceeds the distance limit by 1 cm",
-            "C": "The loop is 1 cm too wide",
-            "D": "The near edge exceeds the limit by 2 cm"
+            "A": "At most 20 cm from the belt end to the near end of the loop",
+            "B": "At most 25 cm from the belt end to the far end of the loop",
+            "C": "At most 25 cm from the belt end to the near end of the loop",
+            "D": "At most 20 cm from the belt end to the far end of the loop"
           },
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e6_s3_q3",
-          "text": "Which item may use neoprene under the wrap rule?",
+          "id": "ipf27_e6_s3_q3",
+          "text": "Which pairing correctly identifies the leather wrist equipment specifically listed in Rule 3.9 and the item that may use neoprene?",
           "options": {
-            "A": "Knee wrap",
-            "B": "Wrist wrap",
-            "C": "Knee sleeve",
-            "D": "Elbow wrap"
+            "A": "Leather weightlifting wrist wraps and neoprene knee wraps",
+            "B": "Leather lifting straps and neoprene knee sleeves",
+            "C": "Leather weightlifting wrist wraps and neoprene knee sleeves",
+            "D": "Leather weightlifting wrist wraps and neoprene wrist wraps"
           },
           "answer": "C"
         },
@@ -476,13 +476,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e6_s5_q2",
-          "text": "A bench press lifter has one below-knee and one above-knee amputation. Which sum gives the addition to 108 kg?",
+          "id": "ipf26v3_e6_s5_q2_r2",
+          "text": "Which entries in the bench press weigh-in chart apply to below-knee and above-knee amputations, respectively?",
           "options": {
-            "A": "3 kg plus 12 kg",
-            "B": "3 kg plus 6 kg",
-            "C": "6 kg plus 12 kg",
-            "D": "2 kg plus 3 kg"
+            "A": "1/54 (≈1.85%) and 1/36 (≈2.78%)",
+            "B": "1/36 (≈2.78%) and 1/18 (≈5.56%)",
+            "C": "1/36 (≈2.78%) and 1/9 (≈11.11%)",
+            "D": "1/18 (≈5.56%) and 1/36 (≈2.78%)"
           },
           "answer": "B"
         },
@@ -509,13 +509,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e6_s5_q5",
-          "text": "Lifting begins at 18:00. The organiser opens weigh-in exactly two hours earlier. How much time separates its normal close from lifting?",
+          "id": "ipf26v3_e6_s5_q5_r2",
+          "text": "The organiser wants to begin weighing a category more than two hours before it lifts, while keeping the standard 90-minute duration. Which part of the plan breaches the rule?",
           "options": {
-            "A": "15 minutes",
-            "B": "30 minutes",
-            "C": "90 minutes",
-            "D": "60 minutes"
+            "A": "Neither, provided the referees are present",
+            "B": "The start is too early",
+            "C": "Both the start and the duration are wrong",
+            "D": "The duration is too short"
           },
           "answer": "B"
         },
@@ -531,13 +531,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e6_s5_q7",
-          "text": "Every lifter in the only class has weighed in by 09:24. The scheduled end was 09:30 and lifting starts at 10:00. When does the confidentiality restriction cease?",
+          "id": "ipf26v3_e6_s5_q7_r2",
+          "text": "All athletes in the only category have completed their weigh-in before the scheduled closing time. Which condition governs release of agreed bodyweights?",
           "options": {
-            "A": "09:45",
-            "B": "09:30",
-            "C": "09:24",
-            "D": "10:00"
+            "A": "The first squat signal",
+            "B": "Expiry of the full weigh-in period in every case",
+            "C": "Completion of weigh-in for everyone in the category",
+            "D": "Completion of the first round"
           },
           "answer": "C"
         },
@@ -602,13 +602,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e6_s6_q5",
-          "text": "The rack command was at 12:01:04, the decision lights at 12:01:10 and the lifter left at 12:01:24. When does the ordinary submission minute expire?",
+          "id": "ipf26v3_e6_s6_q5_r2",
+          "text": "A lifter racks the bar, the decision lights come on and the lifter steps off the platform. Which event starts the minute for submitting the next attempt?",
           "options": {
-            "A": "12:01:40",
-            "B": "12:02:24",
-            "C": "12:02:04",
-            "D": "12:02:10"
+            "A": "The athlete leaving the platform",
+            "B": "The bar reaching the hooks",
+            "C": "The audible Rack command",
+            "D": "Activation of the decision lights"
           },
           "answer": "D"
         },
@@ -684,13 +684,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e6_s7_q2",
-          "text": "A referee has two national powerlifting and one international bench championship this cycle. Which single further event completes the minimum?",
+          "id": "ipf26v3_e6_s7_q2_r2",
+          "text": "Do Category I and Category II referees have different minimum championship counts for re-registration?",
           "options": {
-            "A": "A national powerlifting championship",
-            "B": "A regional training clinic",
-            "C": "An international bench press championship",
-            "D": "A national bench championship"
+            "A": "Yes, Category I needs twice as many international meetings",
+            "B": "Yes, Category I can use Jury appointments alone",
+            "C": "No, the same counts apply to both categories",
+            "D": "Yes, only Category II requires national duty"
           },
           "answer": "C"
         },
@@ -772,13 +772,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e6_s7_q10",
-          "text": "Which pre-contest responsibility belongs jointly to the platform referees?",
+          "id": "ipf27_e6_s7_q10",
+          "text": "Who must report to the platform for the briefing, how early before the session, and who must check scale accuracy and certification?",
           "options": {
-            "A": "Verify scale accuracy and current certification",
-            "B": "Select all referees for the next session",
-            "C": "Approve the national roster and best totals",
-            "D": "Issue the certificate of calibration themselves"
+            "A": "All referees, 15 minutes early, all three platform referees check the scales",
+            "B": "All referees, 5 minutes early, all three platform referees check the scales",
+            "C": "Chief Referee only, 15 minutes early, all three platform referees check the scales",
+            "D": "All referees, 15 minutes early, the Chief Referee alone checks the scales"
           },
           "answer": "A"
         }
@@ -903,13 +903,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e6_s9_q4",
-          "text": "Two lifters both requested 240 kg. The first succeeds. Does the special computer adjustment for a non-multiple apply to 240 kg?",
+          "id": "ipf26v3_e6_s9_q4_r2",
+          "text": "The first of two lifters requesting the same record succeeds. In which case does the special computer adjustment apply?",
           "options": {
-            "A": "Yes, add 0.5 kg after every success",
-            "B": "Yes, add 2.5 kg automatically",
-            "C": "Only if bodyweights are equal",
-            "D": "No, 240 is a multiple of 2.5 kg"
+            "A": "The shared request is a normal 2.5 kg multiple",
+            "B": "The lifters have the same bodyweight in any case",
+            "C": "The second lifter holds the higher lot number in any case",
+            "D": "The shared request is outside the usual 2.5 kg multiples"
           },
           "answer": "D"
         },
@@ -925,13 +925,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e6_s9_q6",
-          "text": "A lifter has 475 kg from squat and bench. What deadlift brings the total exactly 0.5 kg above a standing 750 kg total record?",
+          "id": "ipf26v3_e6_s9_q6_r2",
+          "text": "A fractional deadlift would establish a record only in a different championship from the one the athlete is contesting. May the coach use the smaller record increment?",
           "options": {
-            "A": "275.5 kg",
-            "B": "275 kg",
-            "C": "276 kg",
-            "D": "277.5 kg"
+            "A": "No, the record must be in the championship being contested",
+            "B": "Yes, if the other championship is IPF sanctioned",
+            "C": "Yes, but only in the final round",
+            "D": "Yes, if the lifter is also eligible for the other championship"
           },
           "answer": "A"
         },
@@ -947,13 +947,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e6_s9_q8",
-          "text": "A 180 kg bench record is broken with 181 kg at a three-lift event. How much does that bench contribute to the valid total?",
+          "id": "ipf26v3_e6_s9_q8_r2",
+          "text": "A scorer proposes to round a successful fractional record bench down to a normal 2.5 kg step for the three-lift total. What should the referee advise?",
           "options": {
-            "A": "182.5 kg",
-            "B": "180 kg",
-            "C": "181 kg",
-            "D": "180.5 kg"
+            "A": "Count only the minimum record increment in the total",
+            "B": "Round down for the total only",
+            "C": "Use the full successful weight for the total",
+            "D": "Round to the nearest 2.5 kg for both entries"
           },
           "answer": "C"
         }
@@ -1029,13 +1029,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e6_s10_q7",
-          "text": "A nation has four lifters and seven accredited coaches. How many coaches must stay out of warm-up at minimum?",
+          "id": "ipf26v3_e6_s10_q7_r2",
+          "text": "A nation has four athletes at the competition. What is its maximum number of coaches in the warm-up area?",
           "options": {
-            "A": "1",
-            "B": "3",
-            "C": "2",
-            "D": "None"
+            "A": "Six",
+            "B": "Five",
+            "C": "Four",
+            "D": "Seven"
           },
           "answer": "A"
         }

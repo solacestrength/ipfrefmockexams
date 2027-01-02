@@ -1,5 +1,5 @@
 window.examData = {
-  "title": "Exam 3 – IPF Technical Rules 2026",
+  "title": "Exam 3 – IPF Technical Rules 2027",
   "sections": [
     {
       "title": "1. General Rules of Powerlifting",
@@ -27,24 +27,24 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e3_s1_q3",
-          "text": "A lifter has used all normal attempts on two disciplines and has yet to deadlift. How many prescribed attempts are left, excluding any replacement attempts?",
+          "id": "ipf26v3_e3_s1_q3_r2",
+          "text": "In a standard three-lift competition, how many prescribed attempts does a lifter have in each discipline, excluding any replacement lift?",
           "options": {
-            "A": "Four",
-            "B": "Three",
-            "C": "Two",
-            "D": "Six"
+            "A": "Three for squat and bench, five for deadlift",
+            "B": "Three in each discipline",
+            "C": "Two in each discipline",
+            "D": "Four if the last is a record attempt"
           },
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e3_s1_q4",
-          "text": "A lifter squats 230 and 240 kg, then misses 250 kg. Best bench is 155 kg and best deadlift 290 kg. What total is recorded?",
+          "id": "ipf26v3_e3_s1_q4_r2",
+          "text": "A lifter makes the opener and a heavier second squat. The third is heavier again but fails. Which squat counts towards the total?",
           "options": {
-            "A": "685 kg",
-            "B": "675 kg",
-            "C": "690 kg",
-            "D": "695 kg"
+            "A": "The second, as the best valid squat",
+            "B": "The third, as the heaviest declared squat",
+            "C": "No squat, because the final attempt failed",
+            "D": "The opener, as the first valid squat"
           },
           "answer": "A"
         },
@@ -82,13 +82,13 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e3_s1_q8",
-          "text": "A team scores with third, fifth and eighth place at a Regional Championship. What is the sum?",
+          "id": "ipf26v3_e3_s1_q8_r2",
+          "text": "A team’s two scoring results are third and fifth at a Regional Championship. How many points do they earn together?",
           "options": {
-            "A": "17",
-            "B": "16",
-            "C": "18",
-            "D": "19"
+            "A": "14",
+            "B": "13",
+            "C": "15",
+            "D": "16"
           },
           "answer": "A"
         },
@@ -104,13 +104,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e3_s1_q10",
-          "text": "A nation has entered two male Juniors in one class. How many further male Juniors can it enter in other classes at most?",
+          "id": "ipf26v3_e3_s1_q10_r2",
+          "text": "A federation is selecting its Junior men. Which pair of limits applies to the whole team and to a single bodyweight class, respectively?",
           "options": {
-            "A": "Eight",
-            "B": "Six",
-            "C": "Seven",
-            "D": "Nine"
+            "A": "Nine overall, one per class",
+            "B": "Eight overall, two per class",
+            "C": "Nine overall, two per class",
+            "D": "Eight overall, one per class"
           },
           "answer": "C"
         }
@@ -142,24 +142,24 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e3_s2_q3",
-          "text": "A bar is 2,205 mm long and has 810 mm between its grip marks. Which check fails?",
+          "id": "ipf26v3_e3_s2_q3_r2",
+          "text": "A bar measures 2.21 m overall and has its machined marks 81 cm apart. Which check fails?",
           "options": {
             "A": "Overall length only",
             "B": "Both checks",
-            "C": "Grip marking only",
+            "C": "Mark spacing only",
             "D": "Neither check"
           },
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e3_s2_q4",
-          "text": "The largest disc measures 451 mm across. How does this compare with the upper limit?",
+          "id": "ipf26v3_e3_s2_q4_r2",
+          "text": "What is the maximum permitted diameter of the largest competition discs?",
           "options": {
-            "A": "1 mm within",
-            "B": "Exactly at the limit",
-            "C": "1 mm too large",
-            "D": "9 mm within"
+            "A": "40 cm",
+            "B": "50 cm",
+            "C": "45 cm",
+            "D": "46 cm"
           },
           "answer": "C"
         },
@@ -186,46 +186,46 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e3_s2_q7",
-          "text": "A squat rack starts at 100 cm. How many 2.5 cm increases take it to the minimum required upper reach?",
+          "id": "ipf26v3_e3_s2_q7_r2",
+          "text": "Which combination gives the required minimum upper reach of the squat rack and the size of its adjustment steps?",
           "options": {
-            "A": "28",
-            "B": "29",
-            "C": "30",
-            "D": "27"
+            "A": "1.70 m and 2.5 cm",
+            "B": "1.75 m and 2.5 cm",
+            "C": "1.65 m and 2.5 cm",
+            "D": "1.70 m and 5 cm"
           },
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e3_s2_q8",
-          "text": "A loader puts 75 kg of discs on each end and secures both collars. What weight should the speaker announce?",
+          "id": "ipf26v3_e3_s2_q8_r2",
+          "text": "Which is the lightest disc in the standard competition list before the exception for record attempts is applied?",
           "options": {
-            "A": "172.5 kg",
-            "B": "170 kg",
-            "C": "180 kg",
-            "D": "175 kg"
+            "A": "0.5 kg",
+            "B": "1 kg",
+            "C": "2.5 kg",
+            "D": "1.25 kg"
           },
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e3_s2_q9",
-          "text": "At a meet on 15 May, which calibration is the oldest of these still within the permitted period?",
+          "id": "ipf26v3_e3_s2_q9_r2",
+          "text": "The digital scales meet the capacity and precision requirements. What evidence verifies calibration for the competition?",
           "options": {
-            "A": "1 March the current year",
-            "B": "1 January the previous year",
-            "C": "1 May the previous year",
-            "D": "1 June the previous year"
+            "A": "A same-day comparison against an approved disc alone",
+            "B": "A certificate issued in the current Olympic cycle, regardless of date",
+            "C": "A certificate valid within six months at most",
+            "D": "A calibration certificate valid within one year of the competition"
           },
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e3_s2_q10",
-          "text": "Which of these 2.5 kg discs is within the table limits?",
+          "id": "ipf26v3_e3_s2_q10_r2",
+          "text": "A test report gives a 20 kg disc’s deviation from face value as a percentage. Which deviation is exactly on the permitted percentage boundary?",
           "options": {
-            "A": "2.490 kg",
-            "B": "2.489 kg",
-            "C": "2.485 kg",
-            "D": "2.511 kg"
+            "A": "0.25% above face value",
+            "B": "0.50% above face value",
+            "C": "0.10% below face value",
+            "D": "0.20% below face value"
           },
           "answer": "A"
         }
@@ -312,13 +312,13 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e3_s3_q8",
-          "text": "A belt has two glued leather layers with a concealed pad. Which part makes it illegal?",
+          "id": "ipf27_e3_s3_q8",
+          "text": "A lifter inserts an extra pad between the two glued leather layers of a conventional competition belt. Which feature makes this belt illegal?",
           "options": {
-            "A": "The use of leather rather than vinyl",
+            "A": "The use of leather instead of vinyl",
             "B": "The use of two laminations",
             "C": "The use of glue instead of stitching",
-            "D": "The concealed pad"
+            "D": "The added pad concealed between the layers"
           },
           "answer": "D"
         },
@@ -509,35 +509,35 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e3_s5_q5",
-          "text": "With groups lifting at separate times, Group A has seven lifters. What is the smallest change that satisfies its size rule?",
+          "id": "ipf26v3_e3_s5_q5_r2",
+          "text": "Group B lifts earlier in a separate session. What is the minimum number of lifters required in Group A?",
           "options": {
-            "A": "Add three lifters",
-            "B": "Add two lifters",
-            "C": "Leave it at seven",
-            "D": "Add one lifter"
+            "A": "Ten",
+            "B": "Fourteen",
+            "C": "Six",
+            "D": "Eight"
           },
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e3_s5_q6",
-          "text": "The 83 kg class starts at 16:00. Its weigh-in opens at the earliest permitted time. When does the ordinary window close?",
+          "id": "ipf26v3_e3_s5_q6_r2",
+          "text": "Which pair correctly describes the earliest opening before lifting and the duration of weigh-in, in that order?",
           "options": {
-            "A": "16:00",
-            "B": "14:30",
-            "C": "15:30",
-            "D": "15:00"
+            "A": "1 hour 30 minutes before, lasting 2 hours",
+            "B": "1 hour 30 minutes before, lasting 1 hour 30 minutes",
+            "C": "2 hours before, lasting 1 hour 30 minutes",
+            "D": "2 hours before, lasting 2 hours"
           },
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e3_s5_q7",
-          "text": "For one above-knee amputation a bench press competitor weighs 72 kg without a prosthesis. Which weight is used after the addition?",
+          "id": "ipf26v3_e3_s5_q7_r2",
+          "text": "A single-lift bench press competitor is weighed without a prosthesis. Which fraction applies to an above-knee amputation?",
           "options": {
-            "A": "76 kg",
-            "B": "74 kg",
-            "C": "80 kg",
-            "D": "73.33 kg"
+            "A": "1/18 (≈5.56%)",
+            "B": "1/54 (≈1.85%)",
+            "C": "1/36 (≈2.78%)",
+            "D": "1/9 (≈11.11%)"
           },
           "answer": "A"
         },
@@ -558,13 +558,13 @@ window.examData = {
       "title": "6. Order of Competition",
       "questions": [
         {
-          "id": "ipf26v3_e3_s6_q1",
-          "text": "Two other athletes remain after an ordinary bench spotter error. When the repeat is due, what is the total start allowance?",
+          "id": "ipf26v3_e3_s6_q1_r2",
+          "text": "The third-last lifter receives a repeat after a spotter error on a non-record bench. Which pair correctly describes the compensatory rest and the clock time for the repeat?",
           "options": {
-            "A": "4 minutes",
-            "B": "2 minutes",
-            "C": "1 minute",
-            "D": "3 minutes"
+            "A": "1 minute of rest, 1 minute on the clock",
+            "B": "1 minute of rest, 2 minutes on the clock",
+            "C": "2 minutes of rest, 3 minutes on the clock",
+            "D": "3 minutes of rest, 4 minutes on the clock"
           },
           "answer": "B"
         },
@@ -728,13 +728,13 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e3_s7_q6",
-          "text": "Two international bench-only championships and two national powerlifting championships are logged. What activity is still missing for re-registration?",
+          "id": "ipf26v3_e3_s7_q6_r2",
+          "text": "An otherwise eligible referee has met the national requirement. All their qualifying international duties were at bench-only championships. Do these qualify?",
           "options": {
-            "A": "One national bench-only event",
-            "B": "None",
-            "C": "One international three-lift event",
-            "D": "Two international three-lift events"
+            "A": "Only for Category I referees",
+            "B": "Yes, international bench press championships count",
+            "C": "No, all international duties must be three-lift",
+            "D": "Only if at least one event was also a three-lift championship"
           },
           "answer": "B"
         },
@@ -925,35 +925,35 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e3_s9_q6",
-          "text": "An athlete posts 204.5 kg after a successful 197.5 kg bench. A rival then beats the requested mark in the same round. To what ordinary weight is the request reduced?",
+          "id": "ipf26v3_e3_s9_q6_r2",
+          "text": "An athlete has posted a fractional record attempt for the next round. Which event triggers the rule for revising that request?",
           "options": {
-            "A": "202.5 kg",
-            "B": "200 kg",
-            "C": "205 kg",
-            "D": "204 kg"
+            "A": "Another lifter actually exceeds the requested weight in the preceding round",
+            "B": "A heavier bar is announced but the attempt fails",
+            "C": "Another lifter submits a heavier attempt card",
+            "D": "Another coach asks for a higher record attempt"
           },
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e3_s9_q7",
-          "text": "Two lifters have requested 201 kg for a new individual record. The first by lot succeeds. Under the non-standard equal-request rule, what weight lets the next lifter claim a new record?",
+          "id": "ipf26v3_e3_s9_q7_r2",
+          "text": "Two lifters request the same individual record weight, which is not a multiple of 2.5 kg. The first by lot succeeds. What increase does the computer secretary apply for the next record claim?",
           "options": {
-            "A": "201 kg",
-            "B": "202.5 kg",
-            "C": "203.5 kg",
-            "D": "201.5 kg"
+            "A": "0.25 kg",
+            "B": "1 kg",
+            "C": "2.5 kg",
+            "D": "0.5 kg"
           },
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e3_s9_q8",
-          "text": "The current record is 198.5 kg. What is the lightest weight that can replace it if the attempt is otherwise valid?",
+          "id": "ipf26v3_e3_s9_q8_r2",
+          "text": "Under the record-validity rule, by how much must a new record exceed the previous mark at a minimum?",
           "options": {
-            "A": "200 kg",
-            "B": "199 kg",
-            "C": "198.75 kg",
-            "D": "201 kg"
+            "A": "1 kg",
+            "B": "0.5 kg",
+            "C": "0.25 kg",
+            "D": "2.5 kg"
           },
           "answer": "B"
         }

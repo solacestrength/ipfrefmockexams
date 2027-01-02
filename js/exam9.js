@@ -1,5 +1,5 @@
 window.examData = {
-  "title": "Exam 9 – IPF Technical Rules 2026",
+  "title": "Exam 9 – IPF Technical Rules 2027",
   "sections": [
     {
       "title": "1. General Rules of Powerlifting",
@@ -290,13 +290,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e9_s3_q6",
-          "text": "Which use of a compliant sleeve satisfies both the location and approval rules?",
+          "id": "ipf27_e9_s3_q6",
+          "text": "A knee sleeve was on the 2023–2026 Approved List. Its maker seeks to retain it for 2027–2030. Which statement about approval and use is correct?",
           "options": {
-            "A": "On the elbow, from an approved maker",
-            "B": "On the calf, from an approved maker",
-            "C": "On the knee, from any maker if under 7 mm",
-            "D": "On the knee, from an approved maker"
+            "A": "The old listing carries over automatically for use on the knees only",
+            "B": "Only new models must meet the new standards if the old sleeve is under 7 mm",
+            "C": "The new standards apply and the sleeve may also be worn on the elbow",
+            "D": "The new standards apply and the sleeve may be worn only on the knees"
           },
           "answer": "D"
         },

@@ -1,5 +1,5 @@
 window.examData = {
-  "title": "Exam 1 – IPF Technical Rules 2026",
+  "title": "Exam 1 – IPF Technical Rules 2027",
   "sections": [
     {
       "title": "1. General Rules of Powerlifting",
@@ -49,13 +49,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e1_s1_q5",
-          "text": "At a Continental Championship a nation places first, second and fourth. How many team points do those three earn?",
+          "id": "ipf26v3_e1_s1_q5_r2",
+          "text": "At a Continental Championship one team member wins her class and another finishes second in a different class. How many points do those two results earn together?",
           "options": {
-            "A": "29",
-            "B": "28",
-            "C": "30",
-            "D": "27"
+            "A": "22",
+            "B": "21",
+            "C": "19",
+            "D": "20"
           },
           "answer": "B"
         },
@@ -120,13 +120,13 @@ window.examData = {
       "title": "2. Equipment and Specifications",
       "questions": [
         {
-          "id": "ipf26v3_e1_s2_q1",
-          "text": "With bar and both collars in place, a 185 kg attempt needs how much disc weight on each side?",
+          "id": "ipf26v3_e1_s2_q1_r2",
+          "text": "Which mass does the rulebook specify for the bar with both collars fitted, before any discs are loaded?",
           "options": {
-            "A": "81.25 kg",
-            "B": "82.5 kg",
-            "C": "92.5 kg",
-            "D": "80 kg"
+            "A": "22.5 kg",
+            "B": "20 kg",
+            "C": "27.5 kg",
+            "D": "25 kg"
           },
           "answer": "D"
         },
@@ -219,13 +219,13 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e1_s2_q10",
-          "text": "Which is the heaviest permissible reading for a nominal 20 kg disc?",
+          "id": "ipf26v3_e1_s2_q10_r2",
+          "text": "When a referee checks the mass of competition discs, what percentage of face value is stated in the tolerance rule?",
           "options": {
-            "A": "20.060 kg",
-            "B": "20.100 kg",
-            "C": "20.050 kg",
-            "D": "20.025 kg"
+            "A": "0.025%",
+            "B": "2.5%",
+            "C": "0.25%",
+            "D": "0.5%"
           },
           "answer": "C"
         }
@@ -235,13 +235,13 @@ window.examData = {
       "title": "3. Personal Equipment",
       "questions": [
         {
-          "id": "ipf26v3_e1_s3_q1",
-          "text": "A wrist wrap has 96 cm of fabric plus a 5 cm fastening tab beyond it. How does it measure for inspection?",
+          "id": "ipf27_e1_s3_q1_r2",
+          "text": "At kit check, how should a referee treat the Velcro fastening tab when measuring a standard elastic wrist wrap?",
           "options": {
-            "A": "101 cm, within the limit",
-            "B": "101 cm, over the limit",
-            "C": "96 cm, within the limit",
-            "D": "100 cm, after the tab allowance"
+            "A": "Measure the tab only if it touches the wrist",
+            "B": "Include it within the 1 m maximum length",
+            "C": "Exclude it from the 1 m maximum length",
+            "D": "Allow an extra 5 cm for the tab only"
           },
           "answer": "B"
         },
@@ -312,13 +312,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e1_s3_q8",
-          "text": "A standard short singlet measures 2.9 cm down the inside leg while worn standing. How does it compare with the minimum?",
+          "id": "ipf26v3_e1_s3_q8_r2",
+          "text": "For a standard short singlet, what minimum inside leg length must the referee check, and in which position?",
           "options": {
-            "A": "1 mm over the minimum",
-            "B": "No minimum applies",
-            "C": "1 mm too short",
-            "D": "Exactly the minimum"
+            "A": "3 cm while seated",
+            "B": "5 cm while seated",
+            "C": "3 cm while standing",
+            "D": "5 cm while standing"
           },
           "answer": "C"
         },
@@ -476,19 +476,19 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e1_s5_q2",
-          "text": "In single-lift bench press an athlete weighs 90 kg without a prosthesis. For one below-knee amputation, what is the adjusted bodyweight?",
+          "id": "ipf26v3_e1_s5_q2_r2",
+          "text": "At a single-lift bench championship, which proportion of bodyweight is added for each below-knee amputation?",
           "options": {
-            "A": "100.00 kg",
-            "B": "92.50 kg",
-            "C": "95.00 kg",
-            "D": "91.67 kg"
+            "A": "1/9 (≈11.11%)",
+            "B": "1/36 (≈2.78%)",
+            "C": "1/54 (≈1.85%)",
+            "D": "1/18 (≈5.56%)"
           },
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e1_s5_q3",
-          "text": "A class starts lifting at 14:00. Weigh-in opens at the earliest permitted time. How long is the normal weigh-in period?",
+          "id": "ipf26v3_e1_s5_q3_r2",
+          "text": "The organiser opens weigh-in at the earliest permitted time. How long does the normal weigh-in period itself last?",
           "options": {
             "A": "1 hour 30 minutes",
             "B": "2 hours",
@@ -498,8 +498,8 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e1_s5_q4",
-          "text": "A lifter was nominated at 105 kg at 60 days and 93 kg at 21 days. At weigh-in the scale shows 93.10 kg. Which category may they try to make?",
+          "id": "ipf27_e1_s5_q4",
+          "text": "A lifter was listed at 105 kg on the preliminary nomination 60 days out, then at 93 kg on the final nomination 30 days out. They weigh 93.10 kg on their first visit. Which category may they still try to make?",
           "options": {
             "A": "105 kg only",
             "B": "93 kg only",
@@ -558,8 +558,8 @@ window.examData = {
       "title": "6. Order of Competition",
       "questions": [
         {
-          "id": "ipf26v3_e1_s6_q1",
-          "text": "The last lifter in round two is granted a non-record repeat for equipment failure. What total time goes on the clock when following themselves?",
+          "id": "ipf26v3_e1_s6_q1_r2",
+          "text": "A lifter is granted a non-record repeat for equipment failure and must follow themselves. What time does the rule specify for the clock?",
           "options": {
             "A": "4 minutes",
             "B": "1 minute",
@@ -602,13 +602,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e1_s6_q5",
-          "text": "A single group of 12 finishes squat at 11:20. No broadcast adjustment applies. When should bench begin?",
+          "id": "ipf26v3_e1_s6_q5_r2",
+          "text": "A three-lift session consists of a single group of 12. With no broadcast adjustment, which interval applies between squats and bench presses?",
           "options": {
-            "A": "11:30",
-            "B": "11:40",
-            "C": "11:35",
-            "D": "11:50"
+            "A": "10 minutes",
+            "B": "20 minutes",
+            "C": "15 minutes",
+            "D": "30 minutes"
           },
           "answer": "B"
         },
@@ -657,13 +657,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e1_s6_q10",
-          "text": "The first group begins squats at 10:00. With proper notice, what is the normal deadline for changing a squat opener?",
+          "id": "ipf26v3_e1_s6_q10_r2",
+          "text": "With proper notice from the speaker, what is the normal deadline for the first group to change a squat opener?",
           "options": {
-            "A": "Three attempts before 10:00",
-            "B": "09:55",
-            "C": "09:59",
-            "D": "09:57"
+            "A": "One attempt before the lifter is due",
+            "B": "Three attempts before the lifter is due",
+            "C": "One minute before the first squat round",
+            "D": "Three minutes before the first squat round"
           },
           "answer": "D"
         }
@@ -739,13 +739,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e1_s7_q7",
-          "text": "A Category II referee has officiated at just one international powerlifting championship and no nationals in three years. What is the minimum remaining programme in year four?",
+          "id": "ipf26v3_e1_s7_q7_r2",
+          "text": "Which activity requirement must a Category II referee meet over the four-year re-registration period?",
           "options": {
-            "A": "One international and one national powerlifting championship",
-            "B": "Three national powerlifting championships",
-            "C": "Two international and one national powerlifting championship",
-            "D": "One international and two national powerlifting championships"
+            "A": "Any four national or international championships",
+            "B": "Two international powerlifting championships and two national bench-only championships",
+            "C": "One international powerlifting or bench championship and three national powerlifting championships",
+            "D": "Two international powerlifting or bench press championships and two national powerlifting championships"
           },
           "answer": "D"
         },
@@ -870,13 +870,13 @@ window.examData = {
       "title": "9. World and International Records",
       "questions": [
         {
-          "id": "ipf26v3_e1_s9_q1",
-          "text": "Two lifters of identical bodyweight request 255 kg against a 252.5 kg record. Lot 4 succeeds first and lot 9 then succeeds at the same 255 kg. Who holds the record?",
+          "id": "ipf26v3_e1_s9_q1_r2",
+          "text": "Two lifters of identical bodyweight request the same new squat record at a standard 2.5 kg multiple. Lot 4 succeeds first. Lot 9 then makes the identical lift. Who holds the record?",
           "options": {
-            "A": "Lot 4, first to make 255 kg",
-            "B": "Neither, a 0.5 kg change was compulsory at 255 kg",
+            "A": "Lot 4, who achieved it first",
+            "B": "Neither, an automatic increase was compulsory",
             "C": "Both share the record",
-            "D": "Lot 9, last to succeed"
+            "D": "Lot 9, who achieved it last"
           },
           "answer": "A"
         },
@@ -903,13 +903,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e1_s9_q4",
-          "text": "After 300 kg, A posts 303.5 kg for a record. B lifts 305 kg in the same first round. What does A now take in round two?",
+          "id": "ipf26v3_e1_s9_q4_r2",
+          "text": "A rival exceeds a posted fractional record request before the round ends. The next lower 2.5 kg multiple would still be a legal increase. What happens to the request?",
           "options": {
-            "A": "303.5 kg",
-            "B": "302.5 kg",
-            "C": "305 kg",
-            "D": "305.5 kg"
+            "A": "Keep the fractional request unchanged",
+            "B": "Reduce it to that lower multiple",
+            "C": "Raise it to the next higher multiple",
+            "D": "Raise it automatically above the rival’s new record"
           },
           "answer": "B"
         },
@@ -936,13 +936,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e1_s9_q7",
-          "text": "A lifter makes a valid 1.5 kg improvement on a 250 kg record. Which weight goes into the record book?",
+          "id": "ipf26v3_e1_s9_q7_r2",
+          "text": "A lifter makes a valid record attempt 1.5 kg above the standing record. How much of that improvement is recognised?",
           "options": {
-            "A": "252.5 kg",
-            "B": "251.5 kg",
-            "C": "250 kg",
-            "D": "250.5 kg"
+            "A": "The next full 2.5 kg increment",
+            "B": "The full 1.5 kg",
+            "C": "None until the record is beaten by 2.5 kg",
+            "D": "Only the minimum 0.5 kg"
           },
           "answer": "B"
         },

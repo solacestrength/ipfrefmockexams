@@ -1,5 +1,5 @@
 window.examData = {
-  "title": "Exam 2 – IPF Technical Rules 2026",
+  "title": "Exam 2 – IPF Technical Rules 2027",
   "sections": [
     {
       "title": "1. General Rules of Powerlifting",
@@ -82,7 +82,7 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e2_s1_q8",
+          "id": "ipf27_e2_s1_q8",
           "text": "Which deadlines apply to preliminary and final nominations, respectively, in days before the championship?",
           "options": {
             "A": "30 and 14",
@@ -90,7 +90,7 @@ window.examData = {
             "C": "60 and 21",
             "D": "90 and 21"
           },
-          "answer": "C"
+          "answer": "B"
         },
         {
           "id": "ipf26v3_e2_s1_q9",
@@ -131,13 +131,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e2_s2_q2",
-          "text": "The bar and one regulation collar are on the scale. What should they weigh together?",
+          "id": "ipf26v3_e2_s2_q2_r2",
+          "text": "An official checks each collar separately. What is the prescribed mass of a single competition collar?",
           "options": {
-            "A": "20 kg",
-            "B": "25 kg",
-            "C": "27.5 kg",
-            "D": "22.5 kg"
+            "A": "1.25 kg",
+            "B": "5 kg",
+            "C": "0.5 kg",
+            "D": "2.5 kg"
           },
           "answer": "D"
         },
@@ -153,13 +153,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e2_s2_q4",
-          "text": "A 25 kg disc is weighed. Which is the lightest acceptable reading?",
+          "id": "ipf26v3_e2_s2_q4_r2",
+          "text": "The disc tolerance rule gives a percentage and an alternative figure in grams. Which pair is printed in the rule?",
           "options": {
-            "A": "24.9500 kg",
-            "B": "24.9375 kg",
-            "C": "24.9875 kg",
-            "D": "24.9250 kg"
+            "A": "0.25% or 5 g",
+            "B": "0.25% or 10 g",
+            "C": "0.5% or 5 g",
+            "D": "0.5% or 10 g"
           },
           "answer": "B"
         },
@@ -175,13 +175,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e2_s2_q6",
+          "id": "ipf26v3_e2_s2_q6_r2",
           "text": "Which measurement between the collar faces passes inspection?",
           "options": {
-            "A": "1,330 mm",
-            "B": "1,305 mm",
-            "C": "1,315 mm",
-            "D": "1,325 mm"
+            "A": "1.330 m",
+            "B": "1.305 m",
+            "C": "1.315 m",
+            "D": "1.325 m"
           },
           "answer": "C"
         },
@@ -208,24 +208,24 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e2_s2_q9",
-          "text": "A level 3 m square platform is 12 cm above the stage. What minimum reduction makes its height legal?",
+          "id": "ipf26v3_e2_s2_q9_r2",
+          "text": "Officials are approving the platform height. What is the maximum permitted rise above the surrounding stage or floor?",
           "options": {
-            "A": "1 cm",
-            "B": "3 cm",
-            "C": "2 cm",
-            "D": "No reduction"
+            "A": "5 cm",
+            "B": "12 cm",
+            "C": "10 cm",
+            "D": "15 cm"
           },
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e2_s2_q10",
-          "text": "A squat rack goes from 1.00 m to 1.70 m in 25 mm steps. What feature is still required to secure it?",
+          "id": "ipf26v3_e2_s2_q10_r2",
+          "text": "A squat rack covers the prescribed range in 2.5 cm increments. Which method of securing the selected height must it provide?",
           "options": {
-            "A": "Pins only at its highest position",
-            "B": "A hydraulic lock without securing pins",
+            "A": "Pins at the highest setting only",
+            "B": "A hydraulic lock alone",
             "C": "Pins at the required height",
-            "D": "Pins only at its lowest position"
+            "D": "A friction lock alone"
           },
           "answer": "C"
         }
@@ -246,13 +246,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e2_s3_q2",
-          "text": "Kit check begins at 10:40. When are the referees and Technical Controller required to assemble for it?",
+          "id": "ipf27_e2_s3_q2_r2",
+          "text": "How early must the category referees and Technical Controller assemble for kit check, and how early must all referees be at the platform for the session briefing, respectively?",
           "options": {
-            "A": "10:10",
-            "B": "10:40",
-            "C": "10:35",
-            "D": "10:25"
+            "A": "15 minutes before inspection, 5 minutes before the session",
+            "B": "5 minutes before inspection, 10 minutes before the session",
+            "C": "5 minutes before inspection, 15 minutes before the session",
+            "D": "15 minutes before inspection, 15 minutes before the session"
           },
           "answer": "C"
         },
@@ -323,13 +323,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e2_s3_q9",
-          "text": "An approved belt is fully concealed under a singlet. What change does the rule require?",
+          "id": "ipf27_e2_s3_q9",
+          "text": "An otherwise compliant, approved hybrid padded weightlifting belt has a hook-and-loop (Velcro) closure. The lifter wears it entirely under the singlet. What correction is needed?",
           "options": {
-            "A": "Move it outside only for squat",
-            "B": "Wear it outside the suit",
-            "C": "None if approval is visible at kit check",
-            "D": "Expose the buckle only"
+            "A": "Replace it with a pronged belt worn outside the suit",
+            "B": "Move the same belt outside the suit",
+            "C": "Expose the fastening and leave the belt under the suit",
+            "D": "Remove the padding and keep the belt under the suit"
           },
           "answer": "B"
         },
@@ -476,24 +476,24 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e2_s5_q2",
-          "text": "A bench-only lifter weighs 81 kg without a prosthesis. What is the addition for one below-ankle amputation?",
+          "id": "ipf26v3_e2_s5_q2_r2",
+          "text": "A bench press competitor has a below-ankle amputation. Which bodyweight allowance appears in the fraction chart for that level?",
           "options": {
-            "A": "1.50 kg",
-            "B": "4.50 kg",
-            "C": "9.00 kg",
-            "D": "2.25 kg"
+            "A": "1/54 (≈1.85%)",
+            "B": "1/18 (≈5.56%)",
+            "C": "1/9 (≈11.11%)",
+            "D": "1/36 (≈2.78%)"
           },
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e2_s5_q3",
-          "text": "The first squat is scheduled for 11:30. At what time may the category’s weigh-in start at the earliest?",
+          "id": "ipf26v3_e2_s5_q3_r2",
+          "text": "How far in advance of the start of lifting for a category may its weigh-in open at the earliest?",
           "options": {
-            "A": "10:00",
-            "B": "10:30",
-            "C": "09:00",
-            "D": "09:30"
+            "A": "1 hour",
+            "B": "2 hours 30 minutes",
+            "C": "1 hour 30 minutes",
+            "D": "2 hours"
           },
           "answer": "D"
         },
@@ -558,13 +558,13 @@ window.examData = {
       "title": "6. Order of Competition",
       "questions": [
         {
-          "id": "ipf26v3_e2_s6_q1",
-          "text": "Two groups share a platform. Group B finishes the last squat at 15:45. Without a broadcast change, when does Group A start bench?",
+          "id": "ipf26v3_e2_s6_q1_r2",
+          "text": "Two groups share one platform. With no broadcast adjustment, which interval follows the last squat of the final group before bench pressing begins?",
           "options": {
-            "A": "16:05",
-            "B": "16:00",
-            "C": "15:55",
-            "D": "15:45"
+            "A": "20 minutes",
+            "B": "15 minutes",
+            "C": "10 minutes",
+            "D": "5 minutes"
           },
           "answer": "C"
         },
@@ -613,13 +613,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e2_s6_q6",
-          "text": "A non-record retry is awarded to the second-last squatter in a round. What total time goes on their clock for the retry?",
+          "id": "ipf26v3_e2_s6_q6_r2",
+          "text": "A non-record retry goes to the second-last squatter in a round. What compensatory rest does the rule specify, excluding the normal start allowance?",
           "options": {
-            "A": "1 minute",
-            "B": "4 minutes",
-            "C": "2 minutes",
-            "D": "3 minutes"
+            "A": "4 minutes",
+            "B": "3 minutes",
+            "C": "1 minute",
+            "D": "2 minutes"
           },
           "answer": "D"
         },
@@ -657,13 +657,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e2_s6_q10",
-          "text": "A session combines nine lifters in one class and six in another for powerlifting. What must the organiser do?",
+          "id": "ipf26v3_e2_s6_q10_r2",
+          "text": "A powerlifting session has 15 lifters split across two bodyweight categories. Neither category has ten lifters on its own. Which instruction applies?",
           "options": {
-            "A": "Wait for a sixteenth lifter",
-            "B": "Choose freely because there are two classes",
-            "C": "Form groups because the session has 15",
-            "D": "Keep one group because neither class has 10"
+            "A": "Grouping becomes compulsory only above 15",
+            "B": "Grouping is optional until a single class has 15",
+            "C": "Form groups because the session has 15 lifters",
+            "D": "Keep one group because neither class has ten"
           },
           "answer": "C"
         }
@@ -750,13 +750,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e2_s7_q8",
-          "text": "A referee logs three international powerlifting championships and one national powerlifting championship. Which further assignment meets the minimum re-registration activity requirement?",
+          "id": "ipf26v3_e2_s7_q8_r2",
+          "text": "A referee has officiated at more international championships than required but has not met the national minimum. Can extra international duties cover the shortfall?",
           "options": {
-            "A": "One local invitational",
-            "B": "No further championship",
-            "C": "One national powerlifting championship",
-            "D": "One international bench championship"
+            "A": "Yes, if the referee served as Chief",
+            "B": "Yes, but only a World Powerlifting Championship counts twice",
+            "C": "No, the two activity requirements are separate",
+            "D": "Yes, any international event replaces a national event"
           },
           "answer": "C"
         },
@@ -843,24 +843,24 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e2_s8_q6",
-          "text": "A properly warned referee continues making incompetent decisions. How many of a three-person Jury must support replacement at minimum?",
+          "id": "ipf26v3_e2_s8_q6_r2",
+          "text": "A referee has been warned about incompetent decisions and continues to make them. Which voting rule governs replacement of that referee?",
           "options": {
-            "A": "Two",
-            "B": "One",
-            "C": "Three",
-            "D": "Two plus the Chief Referee"
+            "A": "A majority vote of the Jury",
+            "B": "A majority vote of the other platform referees",
+            "C": "A unanimous vote of the Jury",
+            "D": "The Jury President may act without a vote"
           },
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e2_s8_q7",
-          "text": "A five-person Jury at the World Games has consulted the referees on a blatant 2–1 error. What is the minimum vote for reversal?",
+          "id": "ipf26v3_e2_s8_q7_r2",
+          "text": "At the World Games a five-member Jury has consulted the referees about a blatant error in a 2–1 decision. What vote is required for reversal?",
           "options": {
-            "A": "Two of five",
-            "B": "Four of five",
-            "C": "Three of five",
-            "D": "Five of five"
+            "A": "A unanimous platform panel and a majority of the Jury",
+            "B": "A unanimous Jury",
+            "C": "A majority of the Jury",
+            "D": "A majority of the original platform referees"
           },
           "answer": "C"
         }
@@ -881,13 +881,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e2_s9_q2",
-          "text": "A makes 300 kg and posts 301 kg for a record. B then makes 305 kg in that round. What is A’s revised next weight?",
+          "id": "ipf26v3_e2_s9_q2_r2",
+          "text": "A rival overtakes a fractional request. Rounding down would now repeat the lifter’s last successful weight. Which instruction applies?",
           "options": {
-            "A": "302.5 kg",
-            "B": "301 kg",
-            "C": "300 kg",
-            "D": "305.5 kg"
+            "A": "Use the next 2.5 kg step above that success",
+            "B": "Retain the fractional request",
+            "C": "Repeat the successful weight",
+            "D": "Add 0.5 kg to the rival’s record automatically"
           },
           "answer": "A"
         },
@@ -903,13 +903,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e2_s9_q4",
-          "text": "A lifter squats a valid record of 303.5 kg, benches 182.5 kg and deadlifts 325 kg. What total is credited?",
+          "id": "ipf26v3_e2_s9_q4_r2",
+          "text": "During powerlifting, an approved fractional record attempt succeeds and the lifter makes a total. Where does the actual weight count?",
           "options": {
-            "A": "808.5 kg",
-            "B": "811 kg",
-            "C": "810 kg",
-            "D": "812.5 kg"
+            "A": "Only in a separate record register",
+            "B": "In both the individual lift and the total",
+            "C": "In the individual lift only, with the total rounded down",
+            "D": "In the total only, with the lift rounded down"
           },
           "answer": "B"
         },

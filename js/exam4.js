@@ -1,5 +1,5 @@
 window.examData = {
-  "title": "Exam 4 – IPF Technical Rules 2026",
+  "title": "Exam 4 – IPF Technical Rules 2027",
   "sections": [
     {
       "title": "1. General Rules of Powerlifting",
@@ -38,26 +38,26 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e4_s1_q4",
-          "text": "A lifter turns 39 in August. When can they first enter Masters I?",
+          "id": "ipf26v3_e4_s1_q4_r2",
+          "text": "What determines the beginning of Masters I eligibility?",
           "options": {
-            "A": "On the 39th birthday",
-            "B": "1 January of the following year",
-            "C": "On the 40th birthday",
-            "D": "1 January of the current year"
+            "A": "The lifter’s 40th birthday",
+            "B": "1 January of the year the lifter turns 40",
+            "C": "1 January following their 40th birthday",
+            "D": "The day after their 39th birthday"
           },
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e4_s1_q5",
-          "text": "Which result belongs on the roster if the other conditions are met?",
+          "id": "ipf27_e4_s1_q5",
+          "text": "A lifter has only these four results, all in the nominated class. Which total must the federation put on the team roster?",
           "options": {
-            "A": "720 kg at nationals 14 months ago",
-            "B": "715 kg at a club meet last month",
-            "C": "710 kg at nationals 11 months ago",
-            "D": "730 kg at an international 13 months ago"
+            "A": "740 kg at a national championship 19 months ago",
+            "B": "735 kg at a club meet last month",
+            "C": "710 kg at a national championship 11 months ago",
+            "D": "730 kg at an international championship 13 months ago"
           },
-          "answer": "C"
+          "answer": "D"
         },
         {
           "id": "ipf26v3_e4_s1_q6",
@@ -104,15 +104,15 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e4_s1_q10",
-          "text": "A full team lists six additional athletes as reserves. How many must come off to meet the reserve limit?",
+          "id": "ipf27_e4_s1_q10_r2",
+          "text": "A nation has filled its starting places. How many reserves may it list at most, and how far back may it look for their national or international championship totals?",
           "options": {
-            "A": "Two",
-            "B": "One",
-            "C": "None",
-            "D": "Three"
+            "A": "Five reserves, 12 months",
+            "B": "Six reserves, 18 months",
+            "C": "Five reserves, 18 months",
+            "D": "Six reserves, 12 months"
           },
-          "answer": "B"
+          "answer": "C"
         }
       ]
     },
@@ -142,13 +142,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e4_s2_q3",
-          "text": "Which combination of bare bar and individual collar masses is correct?",
+          "id": "ipf26v3_e4_s2_q3_r2",
+          "text": "Which pairing gives the prescribed mass of the bar with collars and the mass of each individual collar?",
           "options": {
-            "A": "25 kg and 2.5 kg",
+            "A": "20 kg and 2.5 kg",
             "B": "20 kg and 1.25 kg",
-            "C": "22.5 kg and 1.25 kg",
-            "D": "20 kg and 2.5 kg"
+            "C": "25 kg and 1.25 kg",
+            "D": "25 kg and 2.5 kg"
           },
           "answer": "D"
         },
@@ -175,8 +175,8 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e4_s2_q6",
-          "text": "A bar has 28.5 mm shaft diameter, 50 mm sleeves and 800 mm between the machined marks. Which measurement fails?",
+          "id": "ipf26v3_e4_s2_q6_r2",
+          "text": "A straight bar has a 28.5 mm shaft, 50 mm sleeves and 80 cm between the machined marks. Which measurement fails?",
           "options": {
             "A": "Sleeve diameter",
             "B": "Shaft diameter",
@@ -186,24 +186,24 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e4_s2_q7",
-          "text": "Which smallest change in bodyweight must be distinguishable by the specified digital readout?",
+          "id": "ipf26v3_e4_s2_q7_r2",
+          "text": "To what precision in kilograms must the digital scales register a lifter’s bodyweight?",
           "options": {
-            "A": "100 g",
-            "B": "1 g",
-            "C": "10 g",
-            "D": "500 g"
+            "A": "Three decimal places",
+            "B": "One decimal place",
+            "C": "Two decimal places",
+            "D": "The nearest half kilogram"
           },
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e4_s2_q8",
-          "text": "Which is the permitted range for a 1.25 kg disc?",
+          "id": "ipf26v3_e4_s2_q8_r2",
+          "text": "Alongside the percentage figure, what fixed mass is named in the general competition disc tolerance rule?",
           "options": {
-            "A": "1.23–1.27 kg",
-            "B": "1.225–1.275 kg",
-            "C": "1.24–1.26 kg",
-            "D": "1.245–1.255 kg"
+            "A": "15 g",
+            "B": "25 g",
+            "C": "10 g",
+            "D": "5 g"
           },
           "answer": "C"
         },
@@ -268,24 +268,24 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e4_s3_q4",
-          "text": "An Equipped lifter has 16 cm of knee coverage above centre and 14 cm below. What fails?",
+          "id": "ipf26v3_e4_s3_q4_r2",
+          "text": "An Equipped lifter is applying knee wraps. Which distribution is legal, measured from the centre of the joint?",
           "options": {
-            "A": "Total coverage only",
-            "B": "Upper extension only",
-            "C": "Nothing, the total is 30 cm",
-            "D": "Both total and lower extension"
+            "A": "16 cm above and 14 cm below",
+            "B": "15 cm above and 15 cm below",
+            "C": "20 cm above and 10 cm below",
+            "D": "14 cm above and 16 cm below"
           },
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e4_s3_q5",
-          "text": "An additional logo is approved in April 2026. When does that approval normally expire?",
+          "id": "ipf26v3_e4_s3_q5_r2",
+          "text": "An additional sponsor logo is approved partway through a calendar year. When does the approval normally expire?",
           "options": {
-            "A": "April 2027",
-            "B": "31 December 2027",
-            "C": "April 2028",
-            "D": "31 December 2026"
+            "A": "Exactly 24 months after approval",
+            "B": "At the end of the following calendar year",
+            "C": "At the end of the year of approval",
+            "D": "Exactly 12 months after approval"
           },
           "answer": "B"
         },
@@ -498,24 +498,24 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e4_s5_q4",
-          "text": "A bench specialist has one hip disarticulation and a measured bodyweight of 81 kg. What is the applicable addition?",
+          "id": "ipf26v3_e4_s5_q4_r2",
+          "text": "For each hip disarticulation, which proportion of the bench press competitor’s bodyweight must officials add?",
           "options": {
-            "A": "4.5 kg",
-            "B": "2.25 kg",
-            "C": "1.5 kg",
-            "D": "9 kg"
+            "A": "1/54 (≈1.85%)",
+            "B": "1/36 (≈2.78%)",
+            "C": "1/18 (≈5.56%)",
+            "D": "1/9 (≈11.11%)"
           },
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e4_s5_q5",
-          "text": "Weigh-in opens at 08:15 for a 10:00 start. When does the normal window expire?",
+          "id": "ipf26v3_e4_s5_q5_r2",
+          "text": "A team wants weigh-in to remain open until lifting begins because the organiser started it two hours beforehand. What is the correct response?",
           "options": {
-            "A": "10:00",
-            "B": "10:15",
-            "C": "09:30",
-            "D": "09:45"
+            "A": "Allow the full 2 hours only for returning lifters",
+            "B": "Extend it to 2 hours if the session has several groups",
+            "C": "Allow the full 2 hours if all teams agree",
+            "D": "Keep the prescribed 1 hour 30 minute period"
           },
           "answer": "D"
         },
@@ -646,13 +646,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e4_s6_q9",
-          "text": "A third deadlift has already been changed once. The bar has not been loaded or called. What remains, subject to lifting order?",
+          "id": "ipf26v3_e4_s6_q9_r2",
+          "text": "Before the lifter is called to the loaded bar, which changes may be made to the third deadlift, subject to lifting order?",
           "options": {
-            "A": "One change up or down",
-            "B": "Two changes up or down",
-            "C": "No change",
-            "D": "One increase only"
+            "A": "Two changes, either higher or lower",
+            "B": "One change, either higher or lower",
+            "C": "One change in each direction, in that order",
+            "D": "Two increases only"
           },
           "answer": "A"
         },
@@ -673,13 +673,13 @@ window.examData = {
       "title": "7. Referees",
       "questions": [
         {
-          "id": "ipf26v3_e4_s7_q1",
-          "text": "A referee has served at four national powerlifting championships and no internationals. What is the minimum further requirement?",
+          "id": "ipf26v3_e4_s7_q1_r2",
+          "text": "A national federation asks which period counts when checking a referee’s activity for re-registration. Which period should it use?",
           "options": {
-            "A": "Two qualifying internationals",
-            "B": "None, four events suffice",
-            "C": "One international and one national",
-            "D": "One qualifying international"
+            "A": "The preceding four-year period between Olympic years",
+            "B": "The entire period since first qualifying",
+            "C": "The two years following the last examination",
+            "D": "The calendar year immediately before re-registration"
           },
           "answer": "A"
         },
@@ -761,13 +761,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e4_s7_q9",
-          "text": "A Category I candidate earns 66 platform marks and commits two observed duty errors. What total results?",
+          "id": "ipf26v3_e4_s7_q9_r2",
+          "text": "During the Category I practical, what deduction applies to each error in the observed duties at kit check, weigh-in or on the platform?",
           "options": {
-            "A": "90.5",
-            "B": "89",
-            "C": "91",
-            "D": "90"
+            "A": "1 mark",
+            "B": "0.25 mark",
+            "C": "2 marks",
+            "D": "0.5 mark"
           },
           "answer": "D"
         },
@@ -881,13 +881,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e4_s9_q2",
-          "text": "A lifter makes 225 kg and posts 225.5 kg. Before the round ends a rival sets 230 kg. Why can the lifter not simply be assigned 225 kg again?",
+          "id": "ipf26v3_e4_s9_q2_r2",
+          "text": "A lifter posts an ordinary 2.5 kg multiple that would break a record. A rival lifts more in the same round. Is the posted weight automatically reduced under the fractional-request provision?",
           "options": {
-            "A": "They must retain 225.5 kg",
-            "B": "It would repeat a successful weight, so 227.5 kg is required",
-            "C": "They must automatically take 230.5 kg",
-            "D": "It is outside the 2.5 kg grid"
+            "A": "No, it must automatically rise above the new record",
+            "B": "No, it was already an ordinary multiple",
+            "C": "Yes, but only for a second attempt",
+            "D": "Yes, every superseded record request is reduced"
           },
           "answer": "B"
         },
@@ -925,13 +925,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e4_s9_q6",
-          "text": "A lifter’s last good squat was 240 kg. The current record is 242.5 kg. What is the lightest new record weight they may request?",
+          "id": "ipf26v3_e4_s9_q6_r2",
+          "text": "When considering whether a fractional request is high enough for a new record, which mark is the minimum improvement measured against?",
           "options": {
-            "A": "242.5 kg",
-            "B": "243 kg",
-            "C": "240.5 kg",
-            "D": "245 kg"
+            "A": "The heaviest successful attempt so far in this round",
+            "B": "The current record in the relevant category",
+            "C": "The lifter’s last successful attempt",
+            "D": "The lifter’s best result in the qualifying period"
           },
           "answer": "B"
         },
@@ -985,24 +985,24 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e4_s10_q3",
-          "text": "A fourth Equipped lifter joins a group that already contains three teammates. By how much does the wrapping area allowance rise?",
+          "id": "ipf26v3_e4_s10_q3_r2",
+          "text": "The Head Coach has four athletes in one Equipped group. How many coaches may enter the wrapping area for them?",
           "options": {
-            "A": "2",
-            "B": "0",
-            "C": "1",
-            "D": "3"
+            "A": "Four",
+            "B": "Eight",
+            "C": "Six",
+            "D": "Five"
           },
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e4_s10_q4",
-          "text": "A second Classic athlete joins a teammate in the same group. How many additional preparation-area coaches does this earn?",
+          "id": "ipf26v3_e4_s10_q4_r2",
+          "text": "Two Classic athletes from one nation lift together. Which coaching limits apply in the warm-up area and the preparation area, respectively?",
           "options": {
-            "A": "None",
-            "B": "One",
-            "C": "Three",
-            "D": "Two"
+            "A": "Three in warm-up, two in preparation",
+            "B": "Two in warm-up, three in preparation",
+            "C": "Five in warm-up, two in preparation",
+            "D": "Three in warm-up, three in preparation"
           },
           "answer": "A"
         },

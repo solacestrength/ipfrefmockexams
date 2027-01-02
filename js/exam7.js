@@ -1,5 +1,5 @@
 window.examData = {
-  "title": "Exam 7 – IPF Technical Rules 2026",
+  "title": "Exam 7 – IPF Technical Rules 2027",
   "sections": [
     {
       "title": "1. General Rules of Powerlifting",
@@ -60,13 +60,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e7_s1_q6",
-          "text": "A scoring athlete loses nine points for an anti-doping violation. A sixth teammate scored four. What is the net change to the team score?",
+          "id": "ipf26v3_e7_s1_q6_r2",
+          "text": "A scoring athlete loses nine team points for an anti-doping violation. A sixth teammate placed outside the scoring five. What is the effect on the team?",
           "options": {
-            "A": "Minus nine",
-            "B": "Minus five",
-            "C": "Minus four",
-            "D": "No change"
+            "A": "All nine points are removed with no replacement",
+            "B": "The sixth teammate’s points replace the lost points",
+            "C": "Only half of the nine points are removed",
+            "D": "The original team score stands"
           },
           "answer": "A"
         },
@@ -131,13 +131,13 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e7_s2_q2",
-          "text": "Which nominal 5 kg disc is within tolerance?",
+          "id": "ipf26v3_e7_s2_q2_r2",
+          "text": "Two 25 kg discs are outside tolerance in opposite directions. Their combined mass matches the sum of the marked weights. Can the pair be used?",
           "options": {
-            "A": "5.0125 kg",
-            "B": "4.9850 kg",
-            "C": "5.0150 kg",
-            "D": "4.9825 kg"
+            "A": "No, each disc must comply individually",
+            "B": "Yes, if every other disc complies individually",
+            "C": "Yes, if the pair is loaded on opposite sleeves",
+            "D": "Yes, except for World record attempts"
           },
           "answer": "A"
         },
@@ -175,13 +175,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e7_s2_q6",
-          "text": "A bar has a 29 mm shaft, 52 mm sleeves and 1,320 mm between collar faces. How many of these measurements exceed their maxima?",
+          "id": "ipf26v3_e7_s2_q6_r2",
+          "text": "A bar has a 29 mm shaft, 52 mm sleeves and 1.32 m between collar faces. Which dimension exceeds its limit?",
           "options": {
-            "A": "Three",
-            "B": "None",
-            "C": "One",
-            "D": "Two"
+            "A": "Distance between collar faces",
+            "B": "None of these measurements",
+            "C": "Shaft diameter",
+            "D": "Sleeve diameter"
           },
           "answer": "B"
         },
@@ -208,13 +208,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e7_s2_q9",
-          "text": "A 252.5 kg bar carries four 25 kg discs per side plus smaller discs. How much smaller-disc weight is on each side?",
+          "id": "ipf26v3_e7_s2_q9_r2",
+          "text": "All the discs carry clear weight markings. When the bar is loaded, who must be able to read the weight on each disc?",
           "options": {
-            "A": "16.25 kg",
-            "B": "15 kg",
-            "C": "13.75 kg",
-            "D": "12.5 kg"
+            "A": "The lifter from behind the bar",
+            "B": "The scorer from the results desk",
+            "C": "The referees",
+            "D": "The coach from the coaching area"
           },
           "answer": "C"
         },
@@ -279,13 +279,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e7_s3_q5",
-          "text": "Which set of buckle types is expressly allowed?",
+          "id": "ipf27_e7_s3_q5",
+          "text": "Under the belt construction rule, which set of fastening systems is complete?",
           "options": {
-            "A": "Double prong and lever only",
-            "B": "Single prong and lever only",
-            "C": "Single and double prong only",
-            "D": "Single prong, double prong and lever"
+            "A": "Traditional buckles and lever systems only",
+            "B": "Lever and ratchet systems only",
+            "C": "Traditional buckles and ratchet systems only",
+            "D": "Traditional buckles, lever systems and ratchet systems"
           },
           "answer": "D"
         },
@@ -323,13 +323,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e7_s3_q9",
-          "text": "Which sleeve construction can pass inspection if it provides no appreciable rebound?",
+          "id": "ipf27_e7_s3_q9",
+          "text": "A manufacturer presents four knee sleeve constructions of the permitted size. Which one meets the material and covering requirements, assuming no appreciable support or rebound?",
           "options": {
-            "A": "A cylinder with a small ventilation hole",
-            "B": "Two supportive neoprene layers totalling 7 mm",
-            "C": "Neoprene with a removable tightening strap",
-            "D": "Single-ply neoprene with one non-supportive fabric layer"
+            "A": "A single ply of synthetic rubber with two fabric covering layers",
+            "B": "Two full plies of synthetic rubber with one fabric layer",
+            "C": "A single ply of synthetic rubber with a drawstring in the covering",
+            "D": "A single ply of neoprene with one non-supportive fabric layer"
           },
           "answer": "D"
         },
@@ -509,13 +509,13 @@ window.examData = {
           "answer": "A"
         },
         {
-          "id": "ipf26v3_e7_s5_q5",
-          "text": "A woman in a bench-only championship weighs 75.60 kg without her prosthesis. After adjustment for one below-knee amputation, which class covers her adjusted weight?",
+          "id": "ipf26v3_e7_s5_q5_r2",
+          "text": "A bench press lifter has an above-knee amputation and uses a prosthesis. Which weigh-in method follows the rulebook?",
           "options": {
-            "A": "76 kg",
-            "B": "69 kg",
-            "C": "84+ kg",
-            "D": "84 kg"
+            "A": "Remove the prosthesis and add 1/36 of bodyweight (≈2.78%)",
+            "B": "Keep the prosthesis on with no adjustment",
+            "C": "Keep the prosthesis on and add 1/18 of bodyweight (≈5.56%)",
+            "D": "Remove the prosthesis and add 1/18 of bodyweight (≈5.56%)"
           },
           "answer": "D"
         },
@@ -531,13 +531,13 @@ window.examData = {
           "answer": "B"
         },
         {
-          "id": "ipf26v3_e7_s5_q7",
-          "text": "A class starts at 13:00. Officials propose a weigh-in from 10:45 to 12:15. Which assessment is correct?",
+          "id": "ipf26v3_e7_s5_q7_r2",
+          "text": "Only a small number of athletes have entered a category. Which instruction should the official follow for the scheduled weigh-in period?",
           "options": {
-            "A": "Starts 15 minutes too early and runs 30 minutes too long",
-            "B": "Correct duration, opens 15 minutes too early",
-            "C": "Correct opening, closes 15 minutes too early",
-            "D": "Both times comply"
+            "A": "Let the first and last lot numbers determine the duration",
+            "B": "Schedule the normal 1 hour 30 minutes",
+            "C": "Reduce it to 1 hour for fewer than six lifters",
+            "D": "Schedule 2 hours for a single group"
           },
           "answer": "B"
         },
@@ -591,13 +591,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e7_s6_q4",
-          "text": "A successful non-record bench was 137.5 kg. What is the smallest higher ordinary request?",
+          "id": "ipf26v3_e7_s6_q4_r2",
+          "text": "Following a successful bench press, what is the minimum increase for the next attempt if no record is being attempted?",
           "options": {
-            "A": "138.5 kg",
-            "B": "140 kg",
-            "C": "139.5 kg",
-            "D": "138 kg"
+            "A": "1.25 kg",
+            "B": "2.5 kg",
+            "C": "5 kg",
+            "D": "0.5 kg"
           },
           "answer": "B"
         },
@@ -635,13 +635,13 @@ window.examData = {
           "answer": "D"
         },
         {
-          "id": "ipf26v3_e7_s6_q8",
-          "text": "An athlete makes 177.5 kg on the first bench. No card is handed in on time. What is loaded next for this athlete?",
+          "id": "ipf26v3_e7_s6_q8_r2",
+          "text": "An athlete makes the first bench but submits no second attempt within the permitted minute. Which instruction applies?",
           "options": {
-            "A": "180 kg",
-            "B": "No second attempt",
-            "C": "177.5 kg",
-            "D": "182.5 kg"
+            "A": "Increase the successful weight by 2.5 kg",
+            "B": "Forfeit the second attempt",
+            "C": "Repeat the successful weight",
+            "D": "Increase the successful weight by 0.5 kg"
           },
           "answer": "A"
         },
@@ -870,13 +870,13 @@ window.examData = {
       "title": "9. World and International Records",
       "questions": [
         {
-          "id": "ipf26v3_e7_s9_q1",
-          "text": "A lifter squats 220 kg, benches a legal 151.5 kg record and deadlifts 250 kg. By how much does this beat a 620 kg total record?",
+          "id": "ipf26v3_e7_s9_q1_r2",
+          "text": "Before a World record attempt the Technical Controller finds an illegal item. Which fact creates an exception to immediate disqualification under the inspection rule?",
           "options": {
-            "A": "No increase after rounding",
-            "B": "1.5 kg",
-            "C": "0.5 kg",
-            "D": "2.5 kg"
+            "A": "The lifter has not yet touched the bar",
+            "B": "The examining referees inadvertently passed that item",
+            "C": "The lifter’s coach checked it privately",
+            "D": "The item was accepted at a previous championship"
           },
           "answer": "B"
         },
@@ -914,24 +914,24 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e7_s9_q5",
-          "text": "A new mark of 211.5 kg has just been set. A second athlete lifts 211.5 kg too. By what minimum amount must a later valid attempt increase that mark to replace it?",
+          "id": "ipf26v3_e7_s9_q5_r2",
+          "text": "A lifter’s total becomes a new record during the second round of deadlifts. The lifter then misses the third attempt. What happens to the valid second-round record if nobody exceeds it?",
           "options": {
-            "A": "2.5 kg",
-            "B": "0.25 kg",
-            "C": "0.5 kg",
-            "D": "0 kg"
+            "A": "It counts only as an individual lift, never as a total",
+            "B": "It remains provisional until repeated on a third attempt",
+            "C": "It stands, because records can be made on any prescribed attempt",
+            "D": "It lapses unless the final deadlift succeeds"
           },
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e7_s9_q6",
-          "text": "An existing 300 kg record is exceeded by exactly 0.5 kg under otherwise valid conditions. Which statement is accurate?",
+          "id": "ipf26v3_e7_s9_q6_r2",
+          "text": "An otherwise valid record attempt exceeds the current mark by exactly 0.5 kg. Does that satisfy the record margin?",
           "options": {
-            "A": "300.5 kg qualifies at the minimum margin",
-            "B": "The lift rounds down to 300 kg",
-            "C": "Only a 302.5 kg lift qualifies",
-            "D": "The margin must exceed 0.5 kg"
+            "A": "Yes, the stated minimum is inclusive",
+            "B": "Only if it is a third attempt",
+            "C": "Only if it is a single-lift bench record",
+            "D": "No, the improvement must be strictly greater than 0.5 kg"
           },
           "answer": "A"
         },
@@ -1018,13 +1018,13 @@ window.examData = {
           "answer": "C"
         },
         {
-          "id": "ipf26v3_e7_s10_q6",
-          "text": "A second athlete changes from the same group as their teammate to a different group. By how many does that nation’s two-athlete warm-up coach limit increase?",
+          "id": "ipf26v3_e7_s10_q6_r2",
+          "text": "For two teammates, what are the warm-up coach limits in one group and in two different groups, respectively?",
           "options": {
-            "A": "1",
-            "B": "0",
-            "C": "3",
-            "D": "2"
+            "A": "Two together, four split",
+            "B": "Five together, six split",
+            "C": "Three together, six split",
+            "D": "Three together, five split"
           },
           "answer": "D"
         },
